@@ -1,0 +1,10 @@
+// Cloudflare Workers static-assets config: no server code, just the built site.
+// The connected Workers Build runs `npm run build` (markdown -> dist/), then
+// `npx wrangler deploy` publishes dist/ to the edge.
+{
+  "name": "miba-legal",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
