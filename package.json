@@ -1,0 +1,12 @@
+{
+  "name": "miba-legal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Public legal documents for the MIBA iOS app (mibaapp.com)",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "marked": "^16.0.0"
+  }
+}
